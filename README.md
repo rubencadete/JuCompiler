@@ -83,8 +83,5 @@ Available flags:
 
 ## Academic Context
 
-Developed for the Compilers course (2025/2026), by:
-- João Almeida
-- Rúben Cadete
-
+Developed for the Compilers course (2025/2026).
 The goal was to implement a complete compiler pipeline — from lexical analysis to LLVM IR generation — while handling real-world grammar ambiguities, semantic type checking, and error recovery.
